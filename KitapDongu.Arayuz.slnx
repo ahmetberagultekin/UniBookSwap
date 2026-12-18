@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KitapDongu.Arayuz/KitapDongu.Arayuz.csproj" />
+  <Project Path="KitapDongu.Siniflar/KitapDongu.Siniflar.csproj" />
+</Solution>
